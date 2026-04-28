@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>L’AVANT-GARDE | High-End Editorial Fashion</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#050505',
+                        gold: '#BC9354',
+                        glass: 'rgba(255, 255, 255, 0.03)',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        ultra: '0.2em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Global Styles */
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* The Million-Dollar Noise Texture Overlay */
+        .noise-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            content: "";
+            opacity: 0.03;
+            z-index: 9999;
+            pointer-events: none;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+        }
+
+        /* Custom Scrollbar for Luxury Experience */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #BC9354; }
+
+        /* Smooth Navigation Underline Animation */
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: white;
+            transition: width 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="antialiased font-sans">
+    <div class="noise-bg"></div>
+
+    <header id="main-header" class="fixed top-0 w-full z-[100] transition-all duration-500 border-b border-white/10 backdrop-blur-md">
+        <nav class="max-w-[1800px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+            
+            <div class="flex lg:hidden flex-1">
+                <button id="mobile-menu-btn" class="text-white hover:text-gold transition-colors focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+                </button>
+            </div>
+
+            <div class="hidden lg:flex flex-1 space-x-10 uppercase text-[11px] tracking-ultra font-medium">
+                <a href="#" class="nav-link relative py-1">Home</a>
+                <a href="#" class="nav-link relative py-1">Shop</a>
+                <a href="#" class="nav-link relative py-1">Collections</a>
+            </div>
+
+            <div class="flex-none text-center">
+                <a href="/" class="text-2xl lg:text-3xl font-serif tracking-[0.15em] uppercase font-bold italic">
+                    L’Avant-Garde
+                </a>
+            </div>
+
+            <div class="flex flex-1 justify-end items-center space-x-6 lg:space-x-10">
+                <div class="hidden lg:flex space-x-10 uppercase text-[11px] tracking-ultra font-medium">
+                    <a href="#" class="nav-link relative py-1">Editorial</a>
+                    <a href="#" class="nav-link relative py-1">About</a>
+                </div>
+
+                <div class="flex items-center space-x-5 lg:space-x-7">
+                    <button class="hover:text-gold transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                    </button>
+                    <button class="relative hover:text-gold transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span class="absolute -top-2 -right-2 bg-white text-black text-[9px] font-bold px-1.5 py-0.5 rounded-full">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full bg-dark border-b border-white/10 px-6 py-10 flex flex-col space-y-6 uppercase text-xs tracking-widest text-center">
+            <a href="#" class="hover:text-gold">Home</a>
+            <a href="#" class="hover:text-gold">Shop</a>
+            <a href="#" class="hover:text-gold">Collections</a>
+            <a href="#" class="hover:text-gold">Editorial</a>
+            <a href="#" class="hover:text-gold">About</a>
+        </div>
+    </header>
+
+    <script>
+        // Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Header Scroll Effect (Shrink and background change)
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16', 'bg-dark/90');
+                header.classList.remove('h-20', 'backdrop-blur-md');
+            } else {
+                header.classList.add('h-20', 'backdrop-blur-md');
+                header.classList.remove('h-16', 'bg-dark/90');
+            }
+        });
+    </script>
+    <!-- --------------------- -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<section id="hero" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-dark">
+    
+    <div class="absolute inset-0 z-0 opacity-40">
+        <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-gold/20 rounded-full blur-[120px] animate-pulse"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-white/5 rounded-full blur-[150px] animate-pulse" style="animation-delay: 2s;"></div>
+    </div>
+
+    <div class="relative z-10 w-full max-w-[1800px] px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-5 z-30 mt-20 lg:mt-0">
+            <div class="overflow-hidden mb-2">
+                <span id="hero-sub" class="block text-gold uppercase tracking-[0.3em] text-[10px] lg:text-xs font-semibold transform translate-y-full">
+                    Spring / Summer 2026 Collection
+                </span>
+            </div>
+            <h1 id="hero-title" class="text-6xl md:text-8xl lg:text-[10rem] font-serif leading-[0.85] italic tracking-tighter mb-8">
+                <span class="block overflow-hidden"><span class="block transform translate-y-full">Pure</span></span>
+                <span class="block overflow-hidden"><span class="block transform translate-y-full text-outline tracking-normal ml-12 lg:ml-24">Elegance</span></span>
+            </h1>
+            <div id="hero-cta" class="opacity-0 transform translate-y-10">
+                <p class="max-w-xs text-gray-400 text-sm leading-relaxed mb-8 font-light tracking-wide">
+                    Redefining the boundaries of modern tailoring through avant-garde silhouettes and sustainable luxury.
+                </p>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="group relative px-8 py-4 bg-white text-black text-[11px] uppercase tracking-ultra font-bold overflow-hidden transition-all duration-500 hover:text-white">
+                        <span class="relative z-10">Explore Drop</span>
+                        <div class="absolute inset-0 bg-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    </a>
+                    <a href="#" class="text-[11px] uppercase tracking-ultra font-bold border-b border-white/20 pb-1 hover:border-white transition-colors">
+                        View Lookbook
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 relative flex justify-end">
+            <div id="hero-image-wrapper" class="relative w-full lg:w-[85%] aspect-[4/5] overflow-hidden grayscale hover:grayscale-0 transition-all duration-1000 group">
+                <img 
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1287&auto=format&fit=crop" 
+                    alt="Luxury Fashion Model" 
+                    class="w-full h-full object-cover transform scale-110"
+                    id="hero-main-img"
+                >
+                <div class="absolute bottom-8 -left-8 bg-dark p-6 border border-white/10 hidden lg:block backdrop-blur-xl translate-x-10 opacity-0" id="hero-stats">
+                    <span class="block text-[40px] font-serif italic text-gold">01</span>
+                    <span class="text-[10px] uppercase tracking-widest text-gray-400">Limited Edition Piece</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center">
+        <span class="text-[9px] uppercase tracking-[0.5em] text-gray-500 mb-4">Scroll to discover</span>
+        <div class="w-[1px] h-12 bg-gradient-to-b from-white/50 to-transparent"></div>
+    </div>
+</section>
+
+<style>
+    /* Text outline effect for that high-fashion editorial look */
+    .text-outline {
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+    }
+</style>
+
+<script>
+    // GSAP Cinematic Entrance Sequence
+    window.addEventListener('load', () => {
+        const tl = gsap.timeline({ defaults: { ease: "expo.out" } });
+
+        tl.to("#hero-sub", { y: 0, duration: 1 })
+          .to("#hero-title span span", { y: 0, duration: 1.5, stagger: 0.2 }, "-=0.8")
+          .to("#hero-image-wrapper", { clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)", duration: 2 }, "-=1.2")
+          .to("#hero-main-img", { scale: 1, duration: 2.5 }, "-=2")
+          .to("#hero-cta", { opacity: 1, y: 0, duration: 1 }, "-=1.5")
+          .to("#hero-stats", { opacity: 1, x: 0, duration: 1 }, "-=1");
+
+        // Parallax Effect on Mouse Move
+        document.addEventListener("mousemove", (e) => {
+            const { clientX, clientY } = e;
+            const xPos = (clientX / window.innerWidth - 0.5) * 30;
+            const yPos = (clientY / window.innerHeight - 0.5) * 30;
+
+            gsap.to("#hero-main-img", {
+                x: xPos,
+                y: yPos,
+                duration: 1,
+                ease: "power2.out"
+            });
+        });
+    });
+</script>
+<section id="current-drop" class="relative py-32 bg-dark px-6 lg:px-12">
+    
+    <div class="max-w-[1800px] mx-auto mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="reveal">
+            <h2 class="text-[10px] uppercase tracking-[0.5em] text-gold font-bold mb-4 flex items-center">
+                <span class="w-8 h-[1px] bg-gold mr-3"></span>
+                Collection 001
+            </h2>
+            <h3 class="text-4xl md:text-6xl font-serif italic">The Seasonal Drop</h3>
+        </div>
+        <div class="reveal">
+            <a href="#" class="group flex items-center space-x-4 text-[11px] uppercase tracking-ultra font-bold">
+                <span>View All 24 Pieces</span>
+                <div class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-all duration-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <div class="max-w-[1800px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 auto-rows-[300px] md:auto-rows-[400px]">
+        
+        <div class="product-card lg:col-span-4 lg:row-span-2 group relative overflow-hidden bg-glass border border-white/5">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" 
+                 class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" alt="Product">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                <p class="text-gold text-[10px] uppercase tracking-widest mb-2">New Arrival</p>
+                <h4 class="text-2xl font-serif italic mb-4">Sculpted Wool Overcoat</h4>
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-light">$1,250</span>
+                    <button class="bg-white text-black px-6 py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-gold hover:text-white transition-colors">Quick Add</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card lg:col-span-5 lg:row-span-1 group relative overflow-hidden bg-glass border border-white/5">
+            <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1000&auto=format&fit=crop" 
+                 class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" alt="Product">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                <h4 class="text-xl font-serif italic mb-2">Silk Drape Blouse</h4>
+                <span class="text-sm font-light">$480</span>
+            </div>
+        </div>
+
+        <div class="product-card lg:col-span-3 lg:row-span-1 group relative overflow-hidden bg-glass border border-white/5">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" 
+                 class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" alt="Product">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                <h4 class="text-xl font-serif italic mb-2">Pleated Trouser</h4>
+                <span class="text-sm font-light">$620</span>
+            </div>
+        </div>
+
+        <div class="product-card lg:col-span-3 lg:row-span-1 group relative overflow-hidden bg-glass border border-white/5">
+            <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?q=80&w=1000&auto=format&fit=crop" 
+                 class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" alt="Product">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                <h4 class="text-xl font-serif italic mb-2">Monogram Denim</h4>
+                <span class="text-sm font-light">$890</span>
+            </div>
+        </div>
+
+        <div class="product-card lg:col-span-5 lg:row-span-1 group relative overflow-hidden bg-glass border border-white/5">
+            <img src="https://images.unsplash.com/photo-1550639525-c97d455acf70?q=80&w=1000&auto=format&fit=crop" 
+                 class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0" alt="Product">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+                <h4 class="text-xl font-serif italic mb-2">Leather Archive Bag</h4>
+                <span class="text-sm font-light">$1,800</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    // GSAP Scroll Reveal for Grid Items
+    window.addEventListener('DOMContentLoaded', () => {
+        // Register ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Header Reveal
+        gsap.from(".reveal", {
+            scrollTrigger: {
+                trigger: "#current-drop",
+                start: "top 80%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "expo.out"
+        });
+
+        // Product Cards Staggered Animation
+        gsap.from(".product-card", {
+            scrollTrigger: {
+                trigger: ".product-card",
+                start: "top 90%",
+            },
+            y: 100,
+            opacity: 0,
+            duration: 1.2,
+            stagger: {
+                amount: 0.4,
+                from: "start"
+            },
+            ease: "power4.out"
+        });
+    });
+</script>
+<!-- --------- -->
+ <section id="narrative" class="relative w-full overflow-hidden bg-dark border-y border-white/5">
+    
+    <div id="narrative-bg-container" class="relative h-[120vh] w-full">
+        <img 
+            src="https://images.unsplash.com/photo-1445205170230-053b83016050?q=80&w=2071&auto=format&fit=crop" 
+            alt="Brand Narrative" 
+            id="narrative-img"
+            class="absolute top-0 left-0 w-full h-full object-cover grayscale opacity-50 scale-125"
+        >
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-transparent to-dark"></div>
+    </div>
+
+    <div class="absolute inset-0 z-10 flex flex-col items-center justify-center px-6 text-center">
+        <div class="max-w-4xl">
+            <h4 class="narrative-text text-gold uppercase tracking-[0.4em] text-[10px] md:text-xs font-bold mb-8 opacity-0 translate-y-10">
+                The Manifesto
+            </h4>
+            
+            <h2 class="narrative-text text-4xl md:text-7xl font-serif italic leading-tight mb-12 opacity-0 translate-y-10">
+                "We do not follow trends; <br> 
+                <span class="text-outline">we define the silence</span> <br> 
+                between them."
+            </h2>
+
+            <div class="narrative-text flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 opacity-0 translate-y-10">
+                <div class="text-left max-w-[250px]">
+                    <span class="block text-[10px] uppercase tracking-widest text-gray-500 mb-2 font-bold">Origin</span>
+                    <p class="text-xs text-gray-400 leading-relaxed font-light">
+                        Founded in Paris, built for the global citizen who seeks architectural precision in every stitch.
+                    </p>
+                </div>
+                <div class="w-[1px] h-20 bg-white/10 hidden md:block"></div>
+                <div class="text-left max-w-[250px]">
+                    <span class="block text-[10px] uppercase tracking-widest text-gray-500 mb-2 font-bold">Craft</span>
+                    <p class="text-xs text-gray-400 leading-relaxed font-light">
+                        Each piece is a dialogue between traditional craftsmanship and the digital future of tailoring.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="absolute top-12 left-12 hidden lg:block opacity-20">
+        <span class="text-[10px] tracking-[1em] uppercase vertical-text">L'AVANT-GARDE © 2026</span>
+    </div>
+</section>
+
+<style>
+    .vertical-text {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+    }
+    
+    /* Re-using the outline effect for consistency */
+    .text-outline {
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(188, 147, 84, 0.6); /* Gold outline */
+    }
+</style>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 1. Smoother Background Scaling
+        gsap.to("#narrative-img", {
+            scrollTrigger: {
+                trigger: "#narrative",
+                start: "top bottom", 
+                end: "bottom top",
+                scrub: 1.5 // Added higher smoothing
+            },
+            scale: 1.1,
+            ease: "none"
+        });
+
+        // 2. Fluid Text Reveal (Blur + Gradual Opacity)
+        const narrativeTexts = document.querySelectorAll('.narrative-text');
+        
+        narrativeTexts.forEach((text) => {
+            gsap.fromTo(text, 
+                { 
+                    opacity: 0, 
+                    y: 60, 
+                    filter: "blur(10px)" 
+                },
+                {
+                    scrollTrigger: {
+                        trigger: text,
+                        start: "top 90%",
+                        end: "top 40%",
+                        scrub: 1, // Text follows the scroll position fluidly
+                    },
+                    opacity: 1,
+                    y: 0,
+                    filter: "blur(0px)",
+                    ease: "power2.out"
+                }
+            );
+        });
+    
+
+        // 2. Text Content Fade and Reveal
+         
+       
+    });
+</script>
+<!-- -------------------------- -->
+ <section id="categories" class="relative w-full h-[80vh] lg:h-screen bg-dark overflow-hidden flex flex-col lg:flex-row">
+    
+    <div class="category-pillar group relative flex-1 overflow-hidden border-r border-white/5 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:flex-[1.5] cursor-pointer">
+        <div class="absolute inset-0 bg-black/40 z-10 group-hover:bg-black/10 transition-colors duration-700"></div>
+        <img 
+            src="https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=1287&auto=format&fit=crop" 
+            alt="Mens Collection" 
+            class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000"
+        >
+        
+        <div class="absolute inset-0 z-20 flex flex-col items-center justify-center p-12 text-center">
+            <span class="pillar-num text-gold text-[10px] tracking-[0.5em] uppercase mb-4 opacity-0 translate-y-8">01</span>
+            <h2 class="pillar-title text-5xl md:text-7xl font-serif italic mb-6 translate-y-4 transition-transform duration-700 group-hover:translate-y-0">Homme</h2>
+            <div class="pillar-link opacity-0 translate-y-8 transition-all duration-700 group-hover:opacity-100 group-hover:translate-y-0">
+                <a href="#" class="text-[11px] uppercase tracking-ultra font-bold border-b border-white/40 pb-2 hover:border-gold hover:text-gold transition-colors">
+                    Explore Tailoring
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 -right-20 pointer-events-none opacity-5 group-hover:opacity-10 transition-opacity duration-700">
+            <span class="text-[12rem] font-bold uppercase tracking-tighter">MENS</span>
+        </div>
+    </div>
+
+    <div class="category-pillar group relative flex-1 overflow-hidden border-r border-white/5 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:flex-[1.5] cursor-pointer">
+        <div class="absolute inset-0 bg-black/40 z-10 group-hover:bg-black/10 transition-colors duration-700"></div>
+        <img 
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1288&auto=format&fit=crop" 
+            alt="Womens Collection" 
+            class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000"
+        >
+        
+        <div class="absolute inset-0 z-20 flex flex-col items-center justify-center p-12 text-center">
+            <span class="pillar-num text-gold text-[10px] tracking-[0.5em] uppercase mb-4 opacity-0 translate-y-8">02</span>
+            <h2 class="pillar-title text-5xl md:text-7xl font-serif italic mb-6 translate-y-4 transition-transform duration-700 group-hover:translate-y-0">Femme</h2>
+            <div class="pillar-link opacity-0 translate-y-8 transition-all duration-700 group-hover:opacity-100 group-hover:translate-y-0">
+                <a href="#" class="text-[11px] uppercase tracking-ultra font-bold border-b border-white/40 pb-2 hover:border-gold hover:text-gold transition-colors">
+                    View Silhouettes
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 -right-20 pointer-events-none opacity-5 group-hover:opacity-10 transition-opacity duration-700">
+            <span class="text-[12rem] font-bold uppercase tracking-tighter">WMNS</span>
+        </div>
+    </div>
+
+    <div class="category-pillar group relative flex-1 overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:flex-[1.5] cursor-pointer">
+        <div class="absolute inset-0 bg-black/40 z-10 group-hover:bg-black/10 transition-colors duration-700"></div>
+        <img 
+            src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1335&auto=format&fit=crop" 
+            alt="Accessories" 
+            class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000"
+        >
+        
+        <div class="absolute inset-0 z-20 flex flex-col items-center justify-center p-12 text-center">
+            <span class="pillar-num text-gold text-[10px] tracking-[0.5em] uppercase mb-4 opacity-0 translate-y-8">03</span>
+            <h2 class="pillar-title text-5xl md:text-7xl font-serif italic mb-6 translate-y-4 transition-transform duration-700 group-hover:translate-y-0">Objets</h2>
+            <div class="pillar-link opacity-0 translate-y-8 transition-all duration-700 group-hover:opacity-100 group-hover:translate-y-0">
+                <a href="#" class="text-[11px] uppercase tracking-ultra font-bold border-b border-white/40 pb-2 hover:border-gold hover:text-gold transition-colors">
+                    Discover Art
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 -right-20 pointer-events-none opacity-5 group-hover:opacity-10 transition-opacity duration-700">
+            <span class="text-[12rem] font-bold uppercase tracking-tighter">OBJT</span>
+        </div>
+    </div>
+</section>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Entrance animation for the pillars
+        gsap.to(".pillar-num", {
+            scrollTrigger: {
+                trigger: "#categories",
+                start: "top 60%"
+            },
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power4.out"
+        });
+
+        // Subtle Parallax on images inside pillars
+        gsap.utils.toArray(".category-pillar img").forEach(img => {
+            gsap.to(img, {
+                scrollTrigger: {
+                    trigger: "#categories",
+                    scrub: true,
+                    start: "top bottom",
+                    end: "bottom top"
+                },
+                y: "10%",
+                ease: "none"
+            });
+        });
+    });
+</script>
+<!-- ------------------ -->
+ <section id="lookbook" class="relative bg-dark overflow-hidden py-32 border-b border-white/5">
+    <div class="max-w-[1800px] mx-auto px-6 lg:px-12 mb-20 flex justify-between items-end relative z-10">
+        <div>
+            <h2 class="text-gold text-[10px] uppercase tracking-[0.5em] font-bold mb-6">Visual Diary</h2>
+            <h3 class="text-5xl md:text-7xl font-serif italic">Captured Moments</h3>
+        </div>
+        <div class="hidden md:block text-right">
+            <p class="text-[10px] uppercase tracking-[0.3em] text-gray-500 mb-2">Click & Drag to Explore</p>
+            <div class="w-32 h-[1px] bg-white/10 overflow-hidden">
+                <div id="drag-progress-bar" class="h-full bg-gold w-0"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="lookbook-proxy" class="cursor-grab active:cursor-grabbing select-none">
+        <div id="lookbook-items-container" class="flex gap-12 px-6 lg:px-12 w-max">
+            
+            <div class="look-item w-[350px] md:w-[500px]">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 bg-glass">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=1287" 
+                         class="w-full h-full object-cover pointer-events-none" alt="Look 01">
+                </div>
+                <div class="flex justify-between items-center opacity-60">
+                    <span class="text-[10px] tracking-widest uppercase">Archive 01</span>
+                    <span class="italic font-serif text-sm">Sculpted Form</span>
+                </div>
+            </div>
+
+            <div class="look-item w-[350px] md:w-[500px] mt-24">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 bg-glass">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1287" 
+                         class="w-full h-full object-cover pointer-events-none" alt="Look 02">
+                </div>
+                <div class="flex justify-between items-center opacity-60">
+                    <span class="text-[10px] tracking-widest uppercase">Archive 02</span>
+                    <span class="italic font-serif text-sm">Urban Kinetic</span>
+                </div>
+            </div>
+
+            <div class="look-item w-[350px] md:w-[500px]">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 bg-glass">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1287" 
+                         class="w-full h-full object-cover pointer-events-none" alt="Look 03">
+                </div>
+                <div class="flex justify-between items-center opacity-60">
+                    <span class="text-[10px] tracking-widest uppercase">Archive 03</span>
+                    <span class="italic font-serif text-sm">Minimalist Flow</span>
+                </div>
+            </div>
+
+            <div class="look-item w-[350px] md:w-[500px] mt-12">
+                <div class="relative aspect-[3/4] overflow-hidden mb-6 bg-glass">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=1287" 
+                         class="w-full h-full object-cover pointer-events-none" alt="Look 04">
+                </div>
+                <div class="flex justify-between items-center opacity-60">
+                    <span class="text-[10px] tracking-widest uppercase">Archive 04</span>
+                    <span class="italic font-serif text-sm">Shadow Play</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        gsap.registerPlugin(Draggable);
+
+        const container = document.getElementById('lookbook-items-container');
+        const proxy = document.getElementById('lookbook-proxy');
+        
+        // Calculate the maximum drag distance
+        const maxDrag = -(container.offsetWidth - window.innerWidth + 100);
+
+        Draggable.create(container, {
+            type: "x",
+            bounds: { minX: maxDrag, maxX: 0 },
+            inertia: true, // Requires InertiaPlugin (optional, but makes it feel "heavy")
+            edgeResistance: 0.65,
+            onDrag: function() {
+                // Update progress bar based on drag position
+                const progress = this.x / maxDrag;
+                gsap.to("#drag-progress-bar", { width: `${progress * 100}%`, duration: 0.1 });
+            },
+            onThrowUpdate: function() {
+                const progress = this.x / maxDrag;
+                gsap.to("#drag-progress-bar", { width: `${progress * 100}%`, duration: 0.1 });
+            }
+        });
+
+        // Parallax depth effect while scrolling past the section
+        gsap.utils.toArray(".look-item img").forEach((img, i) => {
+            gsap.to(img, {
+                scrollTrigger: {
+                    trigger: "#lookbook",
+                    start: "top bottom",
+                    end: "bottom top",
+                    scrub: true
+                },
+                y: i % 2 === 0 ? 30 : -30,
+                ease: "none"
+            });
+        });
+    });
+</script>
+<!-- -------------- -->
+ <section id="newsletter" class="relative py-32 bg-dark border-t border-white/5 px-6 overflow-hidden">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-[1800px] mx-auto flex flex-col items-center text-center relative z-10">
+        <h4 class="text-gold text-[10px] uppercase tracking-[0.5em] font-bold mb-8 reveal-footer">Access</h4>
+        <h2 class="text-4xl md:text-6xl font-serif italic mb-12 reveal-footer max-w-2xl">
+            Join the L’Avant-Garde <span class="text-outline">Privé</span>
+        </h2>
+        
+        <form id="newsletter-form" class="w-full max-w-lg flex flex-col md:flex-row items-center gap-4 reveal-footer">
+            <div class="relative w-full group">
+                <input 
+                    type="email" 
+                    placeholder="ENTER YOUR EMAIL" 
+                    class="w-full bg-transparent border-b border-white/20 py-4 text-[11px] tracking-widest outline-none focus:border-gold transition-colors placeholder:text-gray-600"
+                    required
+                >
+                <div class="absolute bottom-0 left-0 h-[1px] bg-gold w-0 group-focus-within:w-full transition-all duration-700"></div>
+            </div>
+            <button class="w-full md:w-auto whitespace-nowrap bg-white text-black px-10 py-4 text-[11px] font-bold uppercase tracking-ultra hover:bg-gold hover:text-white transition-all duration-500">
+                Subscribe
+            </button>
+        </form>
+        
+        <p class="mt-8 text-[9px] text-gray-500 uppercase tracking-widest reveal-footer">
+            By subscribing, you agree to our <a href="#" class="underline">Privacy Policy</a>
+        </p>
+    </div>
+</section>
+
+<footer class="bg-[#020202] pt-32 pb-12 px-6 lg:px-12 border-t border-white/5 relative z-10">
+    <div class="max-w-[1800px] mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-16 mb-32">
+            
+            <div class="lg:col-span-4">
+                <a href="#" class="text-2xl font-serif italic tracking-widest uppercase mb-8 block">L’Avant-Garde</a>
+                <p class="text-gray-400 text-xs leading-relaxed max-w-sm mb-8 font-light">
+                    An architectural approach to modern luxury. Redefining the human silhouette through avant-garde tailoring and sustainable craftsmanship since 2026.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><span class="text-[10px] tracking-widest uppercase">Instagram</span></a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><span class="text-[10px] tracking-widest uppercase">TikTok</span></a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><span class="text-[10px] tracking-widest uppercase">Pinterest</span></a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 lg:col-start-6">
+                <h5 class="text-white text-[11px] uppercase tracking-ultra font-bold mb-8">Collections</h5>
+                <ul class="space-y-4 text-gray-500 text-[10px] uppercase tracking-[0.2em] font-medium">
+                    <li><a href="#" class="hover:text-gold transition-colors">Spring / Summer</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Autumn / Winter</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">The Archival Drop</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Accessories</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h5 class="text-white text-[11px] uppercase tracking-ultra font-bold mb-8">Client Service</h5>
+                <ul class="space-y-4 text-gray-500 text-[10px] uppercase tracking-[0.2em] font-medium">
+                    <li><a href="#" class="hover:text-gold transition-colors">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Size Guide</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Sustainability</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-3">
+                <h5 class="text-white text-[11px] uppercase tracking-ultra font-bold mb-8">Flagship Atelier</h5>
+                <p class="text-gray-500 text-[10px] uppercase tracking-[0.2em] leading-loose mb-4">
+                    22 Avenue Montaigne<br>75008 Paris, France
+                </p>
+                <p class="text-gray-500 text-[10px] uppercase tracking-[0.2em]">
+                    atelier@lavantgarde.com
+                </p>
+            </div>
+        </div>
+
+        <div class="border-t border-white/5 pt-12 flex flex-col md:flex-row justify-between items-center gap-8">
+            <span class="text-[9px] text-gray-600 tracking-[0.4em] uppercase">© 2026 L'Avant-Garde. All Rights Reserved.</span>
+            
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 pointer-events-none opacity-[0.03]">
+                <span class="text-[15vw] font-serif italic uppercase leading-none whitespace-nowrap">Avant-Garde</span>
+            </div>
+
+            <div class="flex items-center space-x-8">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="h-3 opacity-30 grayscale" alt="Payment">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" class="h-3 opacity-30 grayscale" alt="Payment">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" class="h-5 opacity-30 grayscale" alt="Payment">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        // Final Footer Reveal
+        gsap.from(".reveal-footer", {
+            scrollTrigger: {
+                trigger: "#newsletter",
+                start: "top 80%"
+            },
+            y: 30,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.15,
+            ease: "power3.out"
+        });
+    });
+</script>
+</body>
+</html>
